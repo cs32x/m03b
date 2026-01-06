@@ -1,7 +1,7 @@
-### chap03b/script1.py
+### m03b/script1.py
 my_book = input('What book would you like as a script? ')
 
-with open('txts/' + my_book) as my_open_book:
+with open(my_book) as my_open_book:
     while True:
         the_line = my_open_book.readline()
 
